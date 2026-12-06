@@ -563,7 +563,7 @@ faqs=[
  ("Что важнее — нагрев или падение напряжения?",
   "На коротких линиях сечение определяет нагрев, на длинных — падение напряжения. Считать нужно оба критерия и выбирать больший результат."),
 ],
-related=["padenie-napryazheniya","sechenie-kabelya","soprotivlenie-provoda"],
+related=["sechenie-po-dline-12v","padenie-napryazheniya","sechenie-kabelya","soprotivlenie-provoda"],
 review_status="estimate",
 sources=[
  dict(title="Maximum voltage drop limit", organization="Schneider Electric Electrical Installation Guide", edition="онлайн-редакция от 05.08.2026", sections=["IEC 60364-5-52 table G.52.1"], accessed="11.08.2026", url="https://www.electrical-installation.org/enwiki/Maximum_voltage_drop_limit"),
