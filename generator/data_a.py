@@ -461,7 +461,7 @@ faqs=[
  ("Почему для трёхфазной линии множитель √3, а не 2?",
   "При симметричной нагрузке токи фаз в нулевом проводе взаимно компенсируются, обратного «полного» пути нет — потери на единицу мощности заметно ниже. Это одна из причин тянуть на мощные удалённые объекты три фазы."),
 ],
-related=["sechenie-kabelya", "soprotivlenie-provoda", "vybor-avtomata"],
+related=["sechenie-po-dline-12v", "sechenie-kabelya", "soprotivlenie-provoda", "vybor-avtomata"],
 review_status="estimate",
 sources=[
  dict(title="Maximum voltage drop limit", organization="Schneider Electric Electrical Installation Guide", edition="онлайн-редакция от 05.08.2026", sections=["IEC 60364-5-52 table G.52.1", "Circuits supplying motors"], accessed="11.08.2026", url="https://www.electrical-installation.org/enwiki/Maximum_voltage_drop_limit"),
